@@ -440,7 +440,7 @@ ul.gallery2 {
 }
 
 .gallery2 img {
-    border-radius: var(--spacing-small);
+    /* border-radius: var(--spacing-small); */
     max-width: 100%;
     height: 100%;
     /* max-height: 100%; */
@@ -469,12 +469,14 @@ ul.gallery2 {
     background: var(--color-secondary);
     color: var(--color-on-secondary);
 
-    border-radius: 0 0 var(--spacing-small) var(--spacing-small);
+    /* border-radius: 0 0 var(--spacing-small) var(--spacing-small); */
     padding: var(--spacing-smaller);
 
     padding-top: var(--spacing-small);
     padding-bottom: var(--spacing-small);
 }
+
+ /* FULL DISPLAY */
 
 .full-image-display {
     background-color: var(--color-below-display);
@@ -517,3 +519,95 @@ audio {
     display: block;
     margin-bottom: var(--spacing-small);
 }
+
+
+/* ------ Thumbnails ------ */
+/* NOTE: most of this section is copy+pasted from "sec-[...]" */
+.thumbnail {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: var(--spacing-normal);
+    
+    margin-top: var(--spacing-small);
+    margin-bottom: var(--spacing-normal);
+}
+
+.thumbnail img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%
+}
+
+.tn-media {
+    flex: 0 0 384px;
+    position: sticky; /* Idk why this works */
+    display: block;
+    /* cursor: pointer; */
+}
+
+.tn-image-content {
+    width: 100%;
+    position: absolute;
+    height: 100%;
+    text-align: center;
+    /* border: solid red 1px; */
+    z-index: 1;
+    display: flex;
+    flex-direction: column-reverse;
+    /* opacity: 0; */
+    transition: opacity 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.tn-image-info {
+    /* height: var(--spacing-large); */
+    background: var(--color-secondary);
+    color: var(--color-on-secondary);
+
+    /* border-radius: 0 0 var(--spacing-small) var(--spacing-small); */
+    padding: var(--spacing-smaller);
+
+    padding-top: var(--spacing-small);
+    padding-bottom: var(--spacing-small);
+    text-transform: uppercase;
+}
+
+.tn-body {
+    flex: 1 0 256px;
+    display: block;
+}
+
+.tn-description {
+    margin-bottom: var(--spacing-small);
+    /* font-style: italic; */
+}
+
+.tn-roles {
+    font-style: italic;
+    color: var(--color-on-bg-light);
+}
+
+.tn-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: baseline;
+    gap: var(--spacing-small);
+    
+    /* margin-top: var(--spacing-normal); */
+    margin-bottom: var(--spacing-small);
+}
+
+.tn-title {
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-semi-bold);
+    text-transform: uppercase;
+}
+
+.tn-date {
+    color: var(--color-on-bg-light);
+}
+
